@@ -1,0 +1,7 @@
+{
+  "name": "Vision Guide: Device Expert",
+  "description": "An AI-powered application that identifies electronic devices through your camera and provides interactive, step-by-step usage guides and tutorials.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
